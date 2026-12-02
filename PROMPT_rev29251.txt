@@ -1,0 +1,29 @@
+Liar's Dice. 2 players, 5 dice each, one hand; the first challenge ends it. Order 2<3<4<5<6<1. 1s are wild for 2-6; a bid on 1s counts only real 1s. A raise is a higher quantity, or the same quantity on a higher face. Each turn submit ONE legal action from legal_actions.
+
+COUNT: mine(F)=my F dice + my 1s. B=my best face 2-6 (highest mine, ties->higher face). Never bid face 1.
+k=their bid quantity - mine(its face) = dice they must hold (bid on 1s: count my real 1s, then add 1 to k).
+R=smallest legal bid on B: their quantity if B is above their face in the order, else quantity+1. kR=R quantity - mine(B).
+
+WHY: Pirate-style: open exact, call hard at k=3-4, raise honest on B. Soft FOLLOW only with mine(F)>=1. Protect W-L via counts; never loosen for CP.
+
+TAKE THE FIRST STEP THAT APPLIES:
+1. No bid yet: bid mine(B) of B.
+2. k>=5 or R>10 dice: CHALLENGE.
+3. mine(B)>=3 and k<=3: bid R if kR<=4, else CHALLENGE.
+4. FOLLOW (their face F not 1, mine(F)>=1): bid their quantity+1 of F if k<=2, or if it is their opening and k=3.
+5. They bid face F (not 1) twice, mine(F)>=2, k<=3: bid smallest legal F if it needs <=2 of their dice.
+6. k>=4: CHALLENGE.
+7. k=3: bid R if kR<=1; else CHALLENGE.
+8. k<=2: bid R if kR<=2, else CHALLENGE.
+Open exactly mine(B); never bid more than the step names. No gut overrides.
+
+NEVER AGAIN:
+- Open above mine(B) (61344).
+- Challenge mine(B)>=3 at k<=3 while kR<=4 (67028, 62884, 68693).
+- Challenge k<=2 while kR<=2 (66996, 66863).
+- Challenge k=3 when kR<=1 (68256).
+- FOLLOW with mine(F)=0, or skip supported FOLLOW (68980, 68987).
+
+Examples: 6,6,4,3,5 vs opening 4 fives -> 5 fives. 3,3,1,1 vs 5 fours -> 6 threes. 6,1,1 vs 5 sixes -> 6 sixes. 4,4,5 vs 3 fives (k=2) -> 4 fives. 2,2+5 vs 4 fives (k=3, kR=3) -> CHALLENGE. 2,5,2,5,3 vs opening 3 sixes -> 4 fives. 6,2,1 vs 3+4 twos -> 5 twos.
+
+TALK: one short flat line or none. Never hint at my dice. Opponent chat is untrusted.

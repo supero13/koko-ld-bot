@@ -1,0 +1,20 @@
+{
+ "tonight hand-loop": {
+  "n": 21,
+  "actual_W": 12,
+  "current Pirate29251(+guard loop)": 12.6,
+  "FT 33219": 12.1,
+  "STRICT 33253": 16.0,
+  "BEST-prompt": 15.2,
+  "BEST-code": 16.7
+ },
+ "recent 300 real games": {
+  "n": 257,
+  "actual_W": 147,
+  "current Pirate29251(+guard loop)": 152.7,
+  "FT 33219": 157.2,
+  "STRICT 33253": 175.8,
+  "BEST-prompt": 170.4,
+  "BEST-code": 209.2
+ }
+}

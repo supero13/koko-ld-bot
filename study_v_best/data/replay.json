@@ -1,0 +1,46 @@
+{
+ "BEST-code tonight hand-loop LOSSES": {
+  "BEST bids differently -> unknown": 8,
+  "same moves -> same result": 1
+ },
+ "BEST-code tonight hand-loop WINS": {
+  "BEST bids differently -> unknown": 11,
+  "same moves -> same result": 1
+ },
+ "BEST-code recent LOSSES": {
+  "BEST bids differently -> unknown": 113,
+  "same moves -> same result": 4,
+  "BEST challenges earlier -> LOSS anyway": 1,
+  "BEST raises instead of our losing call -> unknown": 3,
+  "BEST challenges earlier -> WIN": 1
+ },
+ "BEST-code recent WINS": {
+  "BEST bids differently -> unknown": 146,
+  "same moves -> same result": 11,
+  "BEST challenges earlier -> LOSS anyway": 1,
+  "BEST challenges earlier -> WIN": 1
+ },
+ "BEST-prompt tonight hand-loop LOSSES": {
+  "BEST bids differently -> unknown": 6,
+  "BEST challenges earlier -> LOSS anyway": 1,
+  "same moves -> same result": 2
+ },
+ "BEST-prompt tonight hand-loop WINS": {
+  "BEST bids differently -> unknown": 7,
+  "same moves -> same result": 4,
+  "BEST challenges earlier -> LOSS anyway": 1
+ },
+ "BEST-prompt recent LOSSES": {
+  "BEST bids differently -> unknown": 106,
+  "BEST raises instead of our losing call -> unknown": 1,
+  "same moves -> same result": 9,
+  "BEST challenges earlier -> LOSS anyway": 3,
+  "BEST challenges earlier -> WIN": 3
+ },
+ "BEST-prompt recent WINS": {
+  "BEST bids differently -> unknown": 147,
+  "same moves -> same result": 9,
+  "BEST challenges earlier -> WIN": 1,
+  "BEST challenges earlier -> LOSS anyway": 2
+ }
+}

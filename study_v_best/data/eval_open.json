@@ -1,0 +1,46 @@
+{
+ "holdout_old": {
+  "wl1000": [
+   762,
+   238
+  ],
+  "rate": 0.762
+ },
+ "holdout_new": {
+  "wl1000": [
+   769,
+   231
+  ],
+  "rate": 0.769
+ },
+ "h2h_old_vs_Pirate29251": [
+  1008,
+  1200
+ ],
+ "h2h_new_vs_Pirate29251": [
+  1008,
+  1200
+ ],
+ "h2h_old_vs_STRICT33253": [
+  726,
+  1200
+ ],
+ "h2h_new_vs_STRICT33253": [
+  704,
+  1200
+ ],
+ "tonight hand-loop": {
+  "n": 21,
+  "actual_W": 12,
+  "old": 16.7,
+  "new": 17.3
+ },
+ "recent 257 real games": {
+  "n": 257,
+  "actual_W": 147,
+  "old": 209.2,
+  "new": 207.1
+ },
+ "adopt": false,
+ "reason": "STRICT h2h 704-496 vs old 726-474 is -1.8pp, beyond ~-1pp bar; other tests ok or better"
+}
